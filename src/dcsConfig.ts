@@ -4,7 +4,7 @@
  * @Autor: 地虎降天龙
  * @Date: 2025-12-29 09:16:25
  * @LastEditors: 地虎降天龙
- * @LastEditTime: 2026-11-06 09:33:36
+ * @LastEditTime: 2026-11-25 16:43:17
  */
 import { MECHANICAL_FLOOR_DEFAULTS } from './components/mechanicalFloorComponent/defaults'
 import { ISO_GLOW_DEFAULTS } from './components/isoGlowModelComponent/defaults'
@@ -17,6 +17,7 @@ import { ELEMENTAL_CARD_ENTRIES } from './components/elementalCards/catalog'
 import { PIXEL_FX_ENTRIES } from './components/pixelFx/catalog'
 import { VULCAN_FIRE_DEFAULTS } from './components/vulcanFireComponent/defaults'
 import { DIVINE_FIRE_DEFAULTS } from './components/divineFireComponent/defaults'
+import { VIBE3D_ASSET_ENTRY } from './components/vibe3dDigitalAssetComponent/config'
 import {
   GNM_EXPRESSION_OPTIONS,
   GNM_HEAD_DEFAULTS,
@@ -24,7 +25,7 @@ import {
 
 const config = {
   name: 'baseSample',
-  version: '4.0.0',
+  version: '4.1.0',
   description: `<div style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;">
   <style>
     .eco-title {
@@ -84,10 +85,12 @@ const config = {
 </div>`,
   categories: [
     { id: 'pixelFx', name: 'PixelFX' },
+    { id: 'digitalAsset', name: '数字资产' },
     { id: 'other', name: '其他' },
   ] as const,
   defaultCategory: 'other' as const,
   components: [
+    VIBE3D_ASSET_ENTRY,
     ...ELEMENTAL_CARD_ENTRIES,
     {
       name: '霓虹立体环形图',

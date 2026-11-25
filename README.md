@@ -422,6 +422,12 @@ default: {
 
 `ActionButton` 属于动作型 metadata，不要求在 `default` 中提供同名字段。
 
+服务预览和 TvT.js 的 `readConfig` 使用同一份 `config` 生成右侧面板。
+
+- `Select` 可通过 `searchable: true` 启用搜索。选项可提供 `keywords` 和 `category`。
+- `jsonText` 可通过 `variants: { by, fields }` 按其他字段的值显示原生控件。`fields` 按选项值索引，每个控件声明 `key`、`defaultValue` 和对应的配置项。修改控件后写回同一 JSON 字段。
+- 设置 `syncConfig: true` 的组件可用 `configChange` 更新宿主当前配置。声明为 `readonly` 的 `Text` 可显示加载状态等反馈。
+
 ```ts
 config: {
   color: { name: '颜色', com: 'ColorPicker' },
