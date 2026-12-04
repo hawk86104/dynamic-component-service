@@ -18,6 +18,7 @@ import { PIXEL_FX_ENTRIES } from './components/pixelFx/catalog'
 import { VULCAN_FIRE_DEFAULTS } from './components/vulcanFireComponent/defaults'
 import { DIVINE_FIRE_DEFAULTS } from './components/divineFireComponent/defaults'
 import { VIBE3D_ASSET_ENTRY } from './components/vibe3dDigitalAssetComponent/config'
+import { BUILDING_CONFIG, BUILDING_DEFAULTS } from './components/buildingGeneratorComponent/settings'
 import {
   GNM_EXPRESSION_OPTIONS,
   GNM_HEAD_DEFAULTS,
@@ -91,6 +92,18 @@ const config = {
   defaultCategory: 'other' as const,
   components: [
     VIBE3D_ASSET_ENTRY,
+    {
+      name: '港式建筑生成器',
+      type: 'buildingGeneratorComponent',
+      category: 'digitalAsset' as const,
+      comFile: './src/components/buildingGeneratorComponent/index.vue',
+      previewPath: './preview/animated/buildingGeneratorComponent.webp',
+      previewPosterPath: './preview/animated/buildingGeneratorComponent.poster.webp',
+      description: '按楼层、长宽和随机种子生成港式街楼，可调门窗、店面和屋顶细节。模型由 <a href="https://sketchfab.com/3d-models/procedural-hong-kong-building-528a732e84c44fd49c4726f341014a23" target="_blank" rel="noopener noreferrer">uday</a> 提供，采用 CC Attribution 许可。',
+      defaultObject3D: { scale: { x: 0.45, y: 0.45, z: 0.45 } },
+      default: BUILDING_DEFAULTS,
+      config: BUILDING_CONFIG,
+    },
     ...ELEMENTAL_CARD_ENTRIES,
     {
       name: '霓虹立体环形图',

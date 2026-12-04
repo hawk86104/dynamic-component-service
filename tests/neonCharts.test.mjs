@@ -412,7 +412,7 @@ test('both dynamic component entries have real assets and controls for all edita
   let entries = []
   const visit = (node) => {
     if (ts.isPropertyAssignment(node) && node.name.getText(source) === 'components' && ts.isArrayLiteralExpression(node.initializer)) {
-      entries = [...node.initializer.elements]
+      entries = node.initializer.elements.filter(ts.isObjectLiteralExpression)
     }
     ts.forEachChild(node, visit)
   }
