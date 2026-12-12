@@ -17,6 +17,7 @@ import { ELEMENTAL_CARD_ENTRIES } from './components/elementalCards/catalog'
 import { PIXEL_FX_ENTRIES } from './components/pixelFx/catalog'
 import { VULCAN_FIRE_DEFAULTS } from './components/vulcanFireComponent/defaults'
 import { DIVINE_FIRE_DEFAULTS } from './components/divineFireComponent/defaults'
+import { dualJetTrailEntry } from './components/dualJetTrailComponent/catalog'
 import {
   GNM_EXPRESSION_OPTIONS,
   GNM_HEAD_DEFAULTS,
@@ -88,6 +89,7 @@ const config = {
   ] as const,
   defaultCategory: 'other' as const,
   components: [
+    dualJetTrailEntry,
     ...ELEMENTAL_CARD_ENTRIES,
     {
       name: '霓虹立体环形图',

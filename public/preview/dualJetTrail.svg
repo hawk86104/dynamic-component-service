@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="steel"><stop stop-color="#505161"/><stop offset=".08" stop-color="#eef3fa"/><stop offset=".16" stop-color="#7c828d"/><stop offset=".6" stop-color="#444450"/><stop offset=".91" stop-color="#9b9fad"/><stop offset="1" stop-color="#303140"/></linearGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="white"/><stop offset=".36" stop-color="white" stop-opacity=".83"/><stop offset=".95" stop-color="currentColor" stop-opacity="0"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="currentColor" stop-opacity=".68"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
+    <pattern id="vents" width="5" height="20" patternUnits="userSpaceOnUse"><rect width="3.6" height="20" fill="#252633"/></pattern>
+    <g id="bell">
+      <path d="M-11 80h22l4 19h-30Z" fill="url(#steel)" stroke="#a9a6a2"/>
+      <rect x="-17" y="60" width="34" height="17" rx="4" fill="#22232c"/>
+      <path d="M-12 65h24m-24 6h24M-14 100h28" stroke="currentColor" stroke-width="3"/>
+      <ellipse cy="103" rx="36" ry="26" fill="url(#mist)"/>
+      <path d="M-9 101h18L19 280L0 254L-17 289Z" fill="url(#beam)"/>
+      <path d="M-3 102h6l2 145L0 279Z" fill="url(#beam)"/>
+    </g>
+    <g id="unit">
+      <ellipse cy="346" rx="107" ry="33" fill="url(#mist)"/>
+      <path d="M-88 338H88M-96 354H96M-36 315l-50 62M-12 315l-17 62M12 315l17 62M36 315l50 62" stroke="currentColor" opacity=".28"/>
+      <g fill="url(#mist)">
+        <ellipse cy="212" rx="65" ry="122"/>
+        <ellipse cy="277" rx="91" ry="74"/>
+        <circle cx="0" cy="143" r="22"/>
+        <circle cx="10" cy="152" r="23"/>
+        <circle cx="-19" cy="161" r="24"/>
+        <circle cx="24" cy="170" r="25"/>
+        <circle cx="-21" cy="179" r="26"/>
+        <circle cx="12" cy="188" r="27"/>
+        <circle cx="3" cy="197" r="28"/>
+        <circle cx="-19" cy="206" r="29"/>
+        <circle cx="31" cy="215" r="30"/>
+        <circle cx="-35" cy="224" r="31"/>
+        <circle cx="29" cy="233" r="32"/>
+        <circle cx="-13" cy="242" r="33"/>
+        <circle cx="-9" cy="251" r="34"/>
+        <circle cx="30" cy="260" r="35"/>
+        <circle cx="-44" cy="269" r="36"/>
+        <circle cx="45" cy="278" r="37"/>
+        <circle cx="-34" cy="287" r="38"/>
+        <circle cx="11" cy="296" r="39"/>
+      </g>
+      <rect x="-49" y="27" width="98" height="60" rx="10" fill="url(#steel)" stroke="#b5b6be" stroke-width="2"/>
+      <rect x="-39" y="32" width="78" height="21" rx="3" fill="url(#vents)"/>
+      <path d="M-48 83H48" stroke="#101019" stroke-width="6"/>
+      <use href="#bell" x="-24"/><use href="#bell" x="24"/>
+      <g fill="#fff" stroke="currentColor" stroke-width=".6">
+        <path transform="translate(22 137) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(11 147) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-5 157) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-20 167) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-30 177) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-31 187) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-20 197) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-2 207) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(18 217) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(34 227) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(39 237) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(31 247) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(12 257) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-13 267) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-34 277) scale(0.55)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <path transform="translate(-45 287) scale(1)" d="M0-6L1-1L5 0L1 1L0 6L-1 1L-5 0L-1-1Z"/>
+        <animateTransform attributeName="transform" type="translate" from="0 -25" to="0 32" dur="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;.9;0" dur="1.2s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="600" height="400" fill="#070913"/>
+  <use href="#unit" x="100" color="#ffc46a"/>
+  <use href="#unit" x="300" color="#62ceff"/>
+  <use href="#unit" x="500" color="#d493ff"/>
+</svg>
