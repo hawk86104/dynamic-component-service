@@ -19,6 +19,7 @@ import { VULCAN_FIRE_DEFAULTS } from './components/vulcanFireComponent/defaults'
 import { DIVINE_FIRE_DEFAULTS } from './components/divineFireComponent/defaults'
 import { VIBE3D_ASSET_ENTRY } from './components/vibe3dDigitalAssetComponent/config'
 import { BUILDING_CONFIG, BUILDING_DEFAULTS } from './components/buildingGeneratorComponent/settings'
+import { dualJetTrailEntry } from './components/dualJetTrailComponent/catalog'
 import {
   GNM_EXPRESSION_OPTIONS,
   GNM_HEAD_DEFAULTS,
@@ -91,6 +92,7 @@ const config = {
   ] as const,
   defaultCategory: 'other' as const,
   components: [
+    dualJetTrailEntry,
     VIBE3D_ASSET_ENTRY,
     {
       name: '港式建筑生成器',
