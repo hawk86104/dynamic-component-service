@@ -8,7 +8,7 @@ export interface Vibe3dAssetConfig {
 }
 
 export const VIBE3D_ASSET_DEFAULTS: Vibe3dAssetConfig = {
-  modelId: '',
+  modelId: 'industrial-gas-cylinder',
   modelOptionsJson: '{}',
   targetSize: 3.2,
   modelScale: 1,

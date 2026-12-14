@@ -56,7 +56,7 @@ export const VIBE3D_ASSET_ENTRY = {
   previewPath: './preview/vibe3dDigitalAssetComponent.webp',
   previewPosterPath: './preview/vibe3dDigitalAssetComponent.webp',
   description: '在右侧配置中检索并载入 Sci-Fi Kit 模型。可调尺寸、朝向、色调和部分模型的原生参数，并导出 GLB 或复制 JSON。目标最长边设为 0 时使用原始尺寸。',
-  default: { ...VIBE3D_ASSET_DEFAULTS, assetStatus: '请选择模型', assetCopyText: '' },
+  default: { ...VIBE3D_ASSET_DEFAULTS, assetStatus: '等待载入', assetCopyText: '' },
   syncConfig: true,
   config,
 }
